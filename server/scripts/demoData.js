@@ -24,143 +24,267 @@ export const categories = {
 };
 
 /**
- * Free official guides. The ratings (by Asha, Rohan and Meera, in that order)
- * and the comments are invented.
+ * Real YouTube courses. The app loads their pictures from YouTube.
+ * The ratings (by Asha, Rohan and Meera, in that order) and the comments are invented.
  */
 export const courses = [
   {
-    courseName: 'The Java Tutorials',
-    channelName: 'dev.java',
+    courseName: 'Java Full Course for Beginners',
+    channelName: 'Programming with Mosh',
     category: 'Java',
-    cover: 'course-java.jpg',
-    courseUrl: 'https://dev.java/learn/',
-    courseDescription: 'Start with your first program, then move on to classes, generics, collections and streams.',
-    ratings: [null, 3.5, 4],
+    videoId: 'eIrMbAQSU34',
+    courseDescription:
+      'Go from installing Java to writing your first programs, with a free cheat sheet. About 2.5 hours.',
+    ratings: [null, 4, 4.5],
     comments: [],
   },
   {
-    courseName: 'Getting Started with React Native',
-    channelName: 'reactnative.dev',
+    courseName: 'React Native Tutorial for Beginners',
+    channelName: 'Programming with Mosh',
     category: 'React Native',
-    cover: 'course-react-native.jpg',
-    courseUrl: 'https://reactnative.dev/docs/getting-started',
-    courseDescription: 'Core components, state, text input and lists for Android and iOS apps written in React.',
+    videoId: '0-S5a0eXPoc',
+    courseDescription:
+      'Use your web development skills to build an app for iOS and Android. About 2 hours.',
     ratings: [4, null, null],
     comments: [],
   },
   {
-    courseName: 'Vue Interactive Tutorial',
-    channelName: 'vuejs.org',
+    courseName: 'Vue.js Course for Beginners',
+    channelName: 'freeCodeCamp.org',
     category: 'Vue.js',
-    cover: 'course-vue.jpg',
-    courseUrl: 'https://vuejs.org/tutorial/',
-    courseDescription: 'Learn templates, reactivity, forms and components step by step in the browser.',
+    videoId: 'FXpIoQ_rT_c',
+    courseDescription:
+      'Learn Vue 3 and build a product cart, first in the browser and then with the CLI. Taught by Gwen Faraday. About 3.5 hours.',
     ratings: [null, 4.5, null],
     comments: [],
   },
   {
-    courseName: 'Angular Essentials',
-    channelName: 'angular.dev',
+    courseName: 'Angular Crash Course',
+    channelName: 'Traversy Media',
     category: 'Angular',
-    cover: 'course-angular.jpg',
-    courseUrl: 'https://angular.dev/essentials',
-    courseDescription: 'A short tour of components, signals, templates and dependency injection.',
-    ratings: [3.5, 3, null],
+    videoId: '3dHNOWTI7H8',
+    courseDescription:
+      'Learn the basics of Angular by building a project: the CLI, components, inputs and events. About 2 hours.',
+    ratings: [4, null, null],
     comments: [],
   },
   {
-    courseName: 'Kotlin Tour',
-    channelName: 'kotlinlang.org',
+    courseName: 'C++ Tutorial for Beginners',
+    channelName: 'freeCodeCamp.org',
+    category: 'C++',
+    videoId: 'vLnPwxZdW4Y',
+    courseDescription:
+      'An introduction to the core ideas of C++, from setup and variables to strings, numbers and user input. About 4 hours.',
+    ratings: [null, 4, 4],
+    comments: [],
+  },
+  {
+    courseName: 'Kotlin Crash Course',
+    channelName: 'Traversy Media',
     category: 'Kotlin',
-    cover: 'course-kotlin.jpg',
-    courseUrl: 'https://kotlinlang.org/docs/kotlin-tour-welcome.html',
-    courseDescription: 'Variables, collections, control flow, functions, classes and null safety, with exercises.',
-    ratings: [null, 4, 4.5],
-    comments: [{ by: 'Rohan', text: 'The exercises at the end of each chapter really help.' }],
-  },
-  {
-    courseName: 'Your First Django App',
-    channelName: 'djangoproject.com',
-    category: 'Django',
-    cover: 'course-django.jpg',
-    courseUrl: 'https://docs.djangoproject.com/en/stable/intro/tutorial01/',
-    courseDescription: 'Build a small polls site in parts: models, the admin site, views, forms and tests.',
-    ratings: [5, 4, null],
-    comments: [{ by: 'Asha', text: 'Take your time with the models part. The rest builds on it.' }],
-  },
-  {
-    courseName: 'Introduction to Node.js',
-    channelName: 'nodejs.org',
-    category: 'Node.js',
-    cover: 'course-nodejs.jpg',
-    courseUrl: 'https://nodejs.org/en/learn/getting-started/introduction-to-nodejs',
-    courseDescription: 'What Node.js is, how the event loop works and how to write your first web server.',
-    ratings: [4, 4, 3.5],
+    videoId: '5flXf8nuq60',
+    courseDescription:
+      'Variables, operators, conditions, null values, lists and loops, for people new to Kotlin. About 1.5 hours.',
+    ratings: [null, null, 4],
     comments: [],
   },
   {
-    courseName: 'JavaScript Guide',
-    channelName: 'MDN Web Docs',
-    category: 'JavaScript',
-    cover: 'course-javascript.jpg',
-    courseUrl: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide',
-    courseDescription: 'The whole language from grammar and types to promises, iterators and modules.',
-    ratings: [4.5, 5, 4.5],
+    courseName: 'Django Tutorial in Hindi',
+    channelName: 'CodeWithHarry',
+    category: 'Django',
+    videoId: 'JxzZxdht-XY',
+    courseDescription:
+      'Learn Django in Hindi in a single video of about 3 hours, with source code.',
+    ratings: [4.5, null, null],
+    comments: [],
+  },
+  {
+    courseName: 'Angular for Beginners',
+    channelName: 'freeCodeCamp.org',
+    category: 'Angular',
+    videoId: '3qBXWUpoPHo',
+    courseDescription:
+      'Start with TypeScript, then learn binding, dependency injection, forms and routing. Taught by Santosh Yadav. About 17.5 hours.',
+    ratings: [null, 4.5, 4],
+    comments: [],
+  },
+  {
+    courseName: 'Java Tutorial for Beginners',
+    channelName: 'Apna College',
+    category: 'Java',
+    videoId: 'UmnCZ7-9yDY',
+    courseDescription:
+      'Variables, strings, arrays, operators and taking input, with notes to download. About 2 hours.',
+    ratings: [4.5, 4.5, null],
     comments: [
-      { by: 'Meera', text: 'Long, but it answers every question I had about closures.' },
-      { by: 'Rohan', text: 'I use it as a reference next to video courses.' },
+      { by: 'Rohan', text: 'The notes make it easy to revise later.' },
     ],
   },
   {
-    courseName: 'The Python Tutorial',
-    channelName: 'python.org',
-    category: 'Python',
-    cover: 'course-python.jpg',
-    courseUrl: 'https://docs.python.org/3/tutorial/',
-    courseDescription: 'An informal introduction to Python: data structures, modules, errors and classes.',
-    ratings: [5, 4.5, 5],
-    comments: [{ by: 'Rohan', text: 'A good first read if you already know another language.' }],
+    courseName: 'Learn the MERN Stack',
+    channelName: 'freeCodeCamp.org',
+    category: 'MERN',
+    videoId: '7CqJlxBYj-M',
+    courseDescription:
+      'Build an exercise tracker with MongoDB, Express, React and Node.js. Taught by Beau Carnes. About 2 hours.',
+    ratings: [4, 4.5, null],
+    comments: [
+      { by: 'Asha', text: 'Building one app from start to end made the stack click for me.' },
+    ],
   },
   {
-    courseName: 'React Quick Start',
-    channelName: 'react.dev',
+    courseName: 'Kotlin Course for Beginners',
+    channelName: 'freeCodeCamp.org',
+    category: 'Kotlin',
+    videoId: 'F9UC9DY-vIU',
+    courseDescription:
+      'The type system, control flow, functions and classes, starting from your first project. Taught by Nate Ebel. About 2.5 hours.',
+    ratings: [null, 4.5, 4.5],
+    comments: [],
+  },
+  {
+    courseName: 'Node.js Tutorial in Hindi',
+    channelName: 'CodeWithHarry',
+    category: 'Node.js',
+    videoId: 'BLl32FvcdVM',
+    courseDescription:
+      'The fs and os modules, CommonJS and ES6 modules, an HTTP server and Express, in Hindi. About 2 hours.',
+    ratings: [4.5, null, 4],
+    comments: [],
+  },
+  {
+    courseName: 'Django Full Course for Beginners',
+    channelName: 'freeCodeCamp.org',
+    category: 'Django',
+    videoId: 'F5mRW0jo-U4',
+    courseDescription:
+      'Set up a virtual environment, create a project and build a web app with Django. About 4 hours.',
+    ratings: [null, 4.5, 5],
+    comments: [],
+  },
+  {
+    courseName: 'C++ Full Course',
+    channelName: 'Bro Code',
+    category: 'C++',
+    videoId: '-TkoO8Z07hI',
+    courseDescription:
+      'Made for people who have never written code: data types, namespaces, operators and more. 6 hours.',
+    ratings: [null, 5, 4.5],
+    comments: [],
+  },
+  {
+    courseName: 'React JS Full Course in Hindi',
+    channelName: 'CodeWithHarry',
     category: 'React',
-    cover: 'course-react.jpg',
-    courseUrl: 'https://react.dev/learn',
-    courseDescription: 'The ideas you use every day in React: components, JSX, state, events and lists.',
-    ratings: [5, null, 4.5],
-    comments: [{ by: 'Asha', text: 'Do the tic-tac-toe tutorial right after this one.' }],
+    videoId: 'RGKi6LSPDLU',
+    courseDescription:
+      'JSX, props, state, hooks and React Router, with a to-do list project, in Hindi. About 2 hours.',
+    ratings: [4.5, null, 5],
+    comments: [
+      { by: 'Meera', text: 'I had my own to-do app running the same day.' },
+    ],
   },
   {
-    courseName: 'Your First Flutter App',
-    channelName: 'docs.flutter.dev',
+    courseName: 'React Native Course for Beginners',
+    channelName: 'JS Mastery',
+    category: 'React Native',
+    videoId: 'ZBCUegTZF7M',
+    courseDescription:
+      'A crash course in the basics, then a full-stack mobile app built with Expo and Appwrite. About 4.5 hours.',
+    ratings: [null, 5, 4.5],
+    comments: [],
+  },
+  {
+    courseName: 'Learn JavaScript for Beginners',
+    channelName: 'freeCodeCamp.org',
+    category: 'JavaScript',
+    videoId: 'PkZNo7MFNFg',
+    courseDescription:
+      '134 short parts that follow the JavaScript lessons on freecodecamp.org. About 3.5 hours.',
+    ratings: [4.5, 5, 4.5],
+    comments: [
+      { by: 'Meera', text: 'Short parts, so it is easy to stop and continue the next day.' },
+      { by: 'Rohan', text: 'I did the exercises on the website next to the video.' },
+    ],
+  },
+  {
+    courseName: 'Node.js and Express.js Full Course',
+    channelName: 'freeCodeCamp.org',
+    category: 'Node.js',
+    videoId: 'Oe421EPjeBE',
+    courseDescription:
+      'Learn the basics of Node and Express, then build a REST API and other projects. Taught by John Smilga. About 8.5 hours.',
+    ratings: [5, 4.5, null],
+    comments: [
+      { by: 'Asha', text: 'The REST API part is what I needed for work.' },
+    ],
+  },
+  {
+    courseName: 'Python Full Course for Beginners',
+    channelName: 'Programming with Mosh',
+    category: 'Python',
+    videoId: '_uQrJ0TkZlc',
+    courseDescription:
+      'Python for beginners who want to move on to AI, machine learning or web development. About 6 hours.',
+    ratings: [4.5, 5, null],
+    comments: [
+      { by: 'Rohan', text: 'A good first course if you have never written code.' },
+    ],
+  },
+  {
+    courseName: 'Python Tutorial in Hindi',
+    channelName: 'CodeWithHarry',
+    category: 'Python',
+    videoId: 'UrsmFxEIp5k',
+    courseDescription:
+      'From variables to object-oriented programming, with practice sets and projects such as a voice assistant. About 11 hours.',
+    ratings: [5, null, 5],
+    comments: [
+      { by: 'Asha', text: 'The practice sets after each chapter helped me the most.' },
+    ],
+  },
+  {
+    courseName: 'React Full Course',
+    channelName: 'Bro Code',
+    category: 'React',
+    videoId: 'CgkZ7MvWUAA',
+    courseDescription:
+      'A first look at React: card components, styles, props, conditional rendering, lists and hooks. About 5 hours.',
+    ratings: [5, 4.5, 5],
+    comments: [
+      { by: 'Asha', text: 'Small examples, and each one teaches a single idea.' },
+    ],
+  },
+  {
+    courseName: 'The Complete Dart & Flutter Course',
+    channelName: 'Rivaan Ranawat',
     category: 'Flutter',
-    cover: 'course-flutter.jpg',
-    courseUrl: 'https://docs.flutter.dev/get-started/codelab',
-    courseDescription: 'Build a name generator app and learn widgets, state, navigation and responsive layout.',
+    videoId: 'CzRQ9mnmh44',
+    courseDescription:
+      'Learn Dart first, then build Flutter apps for phones, web and desktop. About 21 hours.',
     ratings: [null, 5, 5],
     comments: [
-      { by: 'Meera', text: 'Hot reload makes this fun. I finished it in one evening.' },
-      { by: 'Rohan', text: 'Clear steps, and you end up with a real app.' },
+      { by: 'Meera', text: 'Starting with Dart made Flutter much easier to follow.' },
+      { by: 'Rohan', text: 'Long, but you end up with real apps.' },
     ],
   },
 ];
 
 export const requests = [
   {
-    courseName: 'Dart Language Tour',
-    channelName: 'dart.dev',
+    courseName: 'Dart Programming Tutorial',
+    channelName: 'freeCodeCamp.org',
     category: 'Flutter',
-    cover: 'course-dart.jpg',
-    courseUrl: 'https://dart.dev/language',
-    courseDescription: 'Variables, null safety, classes, async code and isolates in Dart.',
+    videoId: 'Ej_Pcr4uC2Q',
+    courseDescription:
+      'Learn the language behind Flutter in one video. Taught by Mahmud Ahsan. About 1.5 hours.',
   },
   {
-    courseName: 'The TypeScript Handbook',
-    channelName: 'typescriptlang.org',
+    courseName: 'Learn TypeScript',
+    channelName: 'freeCodeCamp.org',
     category: 'JavaScript',
-    cover: 'course-typescript.jpg',
-    courseUrl: 'https://www.typescriptlang.org/docs/handbook/intro.html',
-    courseDescription: 'Everyday types, narrowing, generics and modules for JavaScript developers.',
+    videoId: '30LWjhZzg50',
+    courseDescription:
+      'Add types to JavaScript and catch mistakes before the code runs. Taught by Hitesh Choudhary. About 5 hours.',
   },
 ];

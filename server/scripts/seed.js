@@ -29,9 +29,10 @@ async function seed() {
     Object.entries(categories).map(([categoryName, file]) => ({ categoryName, categoryPic: imagePath(file) })),
   );
   const categoryIds = new Map(savedCategories.map(({ categoryName, _id }) => [categoryName, _id]));
-  const toDocument = ({ cover, category, ratings: _ratings, comments: _comments, ...course }) => ({
+  const toDocument = ({ videoId, category, ratings: _ratings, comments: _comments, ...course }) => ({
     ...course,
-    coursePic: imagePath(cover),
+    courseUrl: `https://www.youtube.com/watch?v=${videoId}`,
+    coursePic: `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`,
     category: categoryIds.get(category),
   });
 

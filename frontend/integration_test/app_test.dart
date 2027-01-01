@@ -8,7 +8,7 @@ import 'package:http/http.dart' as http;
 import 'package:image_picker/image_picker.dart';
 import 'package:integration_test/integration_test.dart';
 
-/// Returns a demo cover, because a test cannot tap inside the phone's photo picker.
+/// Returns a demo picture, because a test cannot tap inside the phone's photo picker.
 class _FakeImagePicker extends ImagePicker {
   @override
   Future<XFile?> pickImage({
@@ -19,7 +19,7 @@ class _FakeImagePicker extends ImagePicker {
     CameraDevice preferredCameraDevice = CameraDevice.rear,
     bool requestFullMetadata = true,
   }) async {
-    final bytes = await http.readBytes(Uri.parse('$baseUrl/uploads/seed/course-dart.jpg'));
+    final bytes = await http.readBytes(Uri.parse('$baseUrl/uploads/seed/flutter.jpg'));
     return XFile.fromData(bytes, name: 'cover.jpg');
   }
 }
@@ -104,7 +104,7 @@ void main() {
     await tester.pageBack();
     await tap(find.byTooltip('Delete $courseName'));
     await tap(find.text('Delete'));
-    await waitFor(find.text('Your First Flutter App'));
+    await waitFor(find.text('The Complete Dart & Flutter Course'));
     expect(find.text(courseName), findsNothing);
 
     await tester.pageBack();

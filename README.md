@@ -29,7 +29,8 @@ course rate it and leave comments, so the next person can see which one is worth
 | --- | --- | --- | --- |
 | <img src="screenshots/signup.png" alt="Sign-up form" width="200"> | <img src="screenshots/menu.png" alt="Side menu for an admin" width="200"> | <img src="screenshots/admin-courses.png" alt="Admin list of current courses" width="200"> | <img src="screenshots/admin-requests.png" alt="Admin list of course requests" width="200"> |
 
-The courses are real free guides. The ratings, comments and people are demo data.
+The courses are real, free YouTube videos that belong to their channels. Their pictures load from YouTube, so
+they need an internet connection. The ratings, comments and people are demo data.
 
 ## Tech stack
 
