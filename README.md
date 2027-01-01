@@ -9,8 +9,6 @@ course rate it and leave comments, so the next person can see which one is worth
 ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose_9-47A248?logo=mongodb&logoColor=white)
 
-The [demo video of the first version](https://www.youtube.com/watch?v=ItlXZoG2WlI) is currently not available on YouTube.
-
 ## Features
 
 - Browse courses by tech stack, or see the newest, highest rated and trending ones
