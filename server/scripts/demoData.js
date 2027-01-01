@@ -1,0 +1,166 @@
+export const PASSWORD = 'demo-pass-123';
+
+export const users = [
+  { name: 'Demo Admin', email: 'admin@courseriver.local', isAdmin: true },
+  { name: 'Asha', email: 'asha@courseriver.local' },
+  { name: 'Rohan', email: 'rohan@courseriver.local' },
+  { name: 'Meera', email: 'meera@courseriver.local' },
+];
+
+export const categories = {
+  Flutter: 'flutter.jpg',
+  React: 'react.jpg',
+  'Node.js': 'nodejs.jpg',
+  JavaScript: 'javascript.jpg',
+  Python: 'python.jpg',
+  Django: 'django.jpg',
+  MERN: 'mern.jpg',
+  'React Native': 'react-native.jpg',
+  Kotlin: 'kotlin.jpg',
+  Java: 'java.jpg',
+  Angular: 'angular.jpg',
+  'Vue.js': 'vue.jpg',
+  'C++': 'cpp.jpg',
+};
+
+/**
+ * Free official guides. The ratings (by Asha, Rohan and Meera, in that order)
+ * and the comments are invented.
+ */
+export const courses = [
+  {
+    courseName: 'The Java Tutorials',
+    channelName: 'dev.java',
+    category: 'Java',
+    cover: 'course-java.jpg',
+    courseUrl: 'https://dev.java/learn/',
+    courseDescription: 'Start with your first program, then move on to classes, generics, collections and streams.',
+    ratings: [null, 3.5, 4],
+    comments: [],
+  },
+  {
+    courseName: 'Getting Started with React Native',
+    channelName: 'reactnative.dev',
+    category: 'React Native',
+    cover: 'course-react-native.jpg',
+    courseUrl: 'https://reactnative.dev/docs/getting-started',
+    courseDescription: 'Core components, state, text input and lists for Android and iOS apps written in React.',
+    ratings: [4, null, null],
+    comments: [],
+  },
+  {
+    courseName: 'Vue Interactive Tutorial',
+    channelName: 'vuejs.org',
+    category: 'Vue.js',
+    cover: 'course-vue.jpg',
+    courseUrl: 'https://vuejs.org/tutorial/',
+    courseDescription: 'Learn templates, reactivity, forms and components step by step in the browser.',
+    ratings: [null, 4.5, null],
+    comments: [],
+  },
+  {
+    courseName: 'Angular Essentials',
+    channelName: 'angular.dev',
+    category: 'Angular',
+    cover: 'course-angular.jpg',
+    courseUrl: 'https://angular.dev/essentials',
+    courseDescription: 'A short tour of components, signals, templates and dependency injection.',
+    ratings: [3.5, 3, null],
+    comments: [],
+  },
+  {
+    courseName: 'Kotlin Tour',
+    channelName: 'kotlinlang.org',
+    category: 'Kotlin',
+    cover: 'course-kotlin.jpg',
+    courseUrl: 'https://kotlinlang.org/docs/kotlin-tour-welcome.html',
+    courseDescription: 'Variables, collections, control flow, functions, classes and null safety, with exercises.',
+    ratings: [null, 4, 4.5],
+    comments: [{ by: 'Rohan', text: 'The exercises at the end of each chapter really help.' }],
+  },
+  {
+    courseName: 'Your First Django App',
+    channelName: 'djangoproject.com',
+    category: 'Django',
+    cover: 'course-django.jpg',
+    courseUrl: 'https://docs.djangoproject.com/en/stable/intro/tutorial01/',
+    courseDescription: 'Build a small polls site in parts: models, the admin site, views, forms and tests.',
+    ratings: [5, 4, null],
+    comments: [{ by: 'Asha', text: 'Take your time with the models part. The rest builds on it.' }],
+  },
+  {
+    courseName: 'Introduction to Node.js',
+    channelName: 'nodejs.org',
+    category: 'Node.js',
+    cover: 'course-nodejs.jpg',
+    courseUrl: 'https://nodejs.org/en/learn/getting-started/introduction-to-nodejs',
+    courseDescription: 'What Node.js is, how the event loop works and how to write your first web server.',
+    ratings: [4, 4, 3.5],
+    comments: [],
+  },
+  {
+    courseName: 'JavaScript Guide',
+    channelName: 'MDN Web Docs',
+    category: 'JavaScript',
+    cover: 'course-javascript.jpg',
+    courseUrl: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide',
+    courseDescription: 'The whole language from grammar and types to promises, iterators and modules.',
+    ratings: [4.5, 5, 4.5],
+    comments: [
+      { by: 'Meera', text: 'Long, but it answers every question I had about closures.' },
+      { by: 'Rohan', text: 'I use it as a reference next to video courses.' },
+    ],
+  },
+  {
+    courseName: 'The Python Tutorial',
+    channelName: 'python.org',
+    category: 'Python',
+    cover: 'course-python.jpg',
+    courseUrl: 'https://docs.python.org/3/tutorial/',
+    courseDescription: 'An informal introduction to Python: data structures, modules, errors and classes.',
+    ratings: [5, 4.5, 5],
+    comments: [{ by: 'Rohan', text: 'A good first read if you already know another language.' }],
+  },
+  {
+    courseName: 'React Quick Start',
+    channelName: 'react.dev',
+    category: 'React',
+    cover: 'course-react.jpg',
+    courseUrl: 'https://react.dev/learn',
+    courseDescription: 'The ideas you use every day in React: components, JSX, state, events and lists.',
+    ratings: [5, null, 4.5],
+    comments: [{ by: 'Asha', text: 'Do the tic-tac-toe tutorial right after this one.' }],
+  },
+  {
+    courseName: 'Your First Flutter App',
+    channelName: 'docs.flutter.dev',
+    category: 'Flutter',
+    cover: 'course-flutter.jpg',
+    courseUrl: 'https://docs.flutter.dev/get-started/codelab',
+    courseDescription: 'Build a name generator app and learn widgets, state, navigation and responsive layout.',
+    ratings: [null, 5, 5],
+    comments: [
+      { by: 'Meera', text: 'Hot reload makes this fun. I finished it in one evening.' },
+      { by: 'Rohan', text: 'Clear steps, and you end up with a real app.' },
+    ],
+  },
+];
+
+export const requests = [
+  {
+    courseName: 'Dart Language Tour',
+    channelName: 'dart.dev',
+    category: 'Flutter',
+    cover: 'course-dart.jpg',
+    courseUrl: 'https://dart.dev/language',
+    courseDescription: 'Variables, null safety, classes, async code and isolates in Dart.',
+  },
+  {
+    courseName: 'The TypeScript Handbook',
+    channelName: 'typescriptlang.org',
+    category: 'JavaScript',
+    cover: 'course-typescript.jpg',
+    courseUrl: 'https://www.typescriptlang.org/docs/handbook/intro.html',
+    courseDescription: 'Everyday types, narrowing, generics and modules for JavaScript developers.',
+  },
+];
